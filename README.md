@@ -24,7 +24,7 @@
 
 | アプリ・教材 | 内容 | 開く |
 |---|---|---|
-| **はじめての年賀状**<br>`hajimete-nengajo` | 夜間中学・日本語クラスの、外国にルーツを持つ生徒のための年賀状ワークショップ。やさしい日本語と6言語の訳で、年賀状の文化を知り、実際に書きます。指導案・テキスト・ワークシート（PDF）つき。 | [アプリ](https://shinu-easy.github.io/hajimete-nengajo/)・[説明](https://github.com/SHINU-easy/hajimete-nengajo) |
+| **はじめての年賀状**<br>`hajimete-nengajo` | 夜間中学・日本語クラスの、外国にルーツを持つ生徒のための年賀状ワークショップ。やさしい日本語と6言語の訳で、年賀状の文化を知り、実際に書きます。指導案・テキスト・ワークシート（PDF、アプリのQRコードつき）を無料で公開。 | [アプリ](https://shinu-easy.github.io/hajimete-nengajo/)・[説明](https://github.com/SHINU-easy/hajimete-nengajo) |
 
 ## 先生のための資料
 
