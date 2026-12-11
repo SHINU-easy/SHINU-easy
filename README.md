@@ -12,7 +12,7 @@
 |---|---|---|
 | **中国語初級作文4段道場**<br>`chugokugo-4dan-dojo` | 初級文法47課を、肯定文・否定文・“吗”疑問文・反復疑問文の4つの形で作文して身につけます。作文・リスニング・発音・単語テスト・印刷用プリントつき。 | [アプリ](https://shinu-easy.github.io/chugokugo-4dan-dojo/)・[説明](https://github.com/SHINU-easy/chugokugo-4dan-dojo) |
 | **一周トーク**（中国語・日本語 会話練習＆インタビューシート）<br>`chugokugo-nihongo-isshu-talk` | 曜日・時間帯・時刻と1週間の予定を話題に、会話練習 → 友だちへのインタビュー → 予定の比較 → 中国語での発表までを1つのアプリで進めます。 | [アプリ](https://shinu-easy.github.io/chugokugo-nihongo-isshu-talk/)・[説明](https://github.com/SHINU-easy/chugokugo-nihongo-isshu-talk) |
-| **HSK・中検 語彙一覧**（試作版） | HSK2025年版の全級（1〜9級）と中国語検定の準4級〜1級の語など12,455語に、独自の日本語訳・英訳を付けた一覧。日本語と意味が違う同形語の注記、中検の過去問頻出度（★）、級・品詞・声調・発音学習の段階での絞り込み、発音の音声（端末の読み上げ機能）、絞り込んだ語の印刷（訳を空欄にした単語テストも）、辞書サイトへのリンクつき。中検過去問の語彙・文法の出題傾向のタブもあります。 | [一覧](https://claude.ai/artifact/39FmnB6zspmKkwmB8U9ieR) |
+| **HSK・中検 語彙一覧**<br>`hsk-chuken-vocab` | HSK2025年版の全級（1〜9級）と中国語検定の準4級〜1級の語など12,733語に、独自の日本語訳・英訳を付けた一覧。日本語と意味が違う同形語の注記、中検の過去問頻出度（★）、級・品詞・声調・子音・母音・発音学習の段階・音節の数での絞り込み（いくつでも選べます）、発音の音声（端末の読み上げ機能）、絞り込んだ語の印刷（訳を空欄にした単語テストも）、辞書サイトへのリンクつき。中検過去問の語彙・文法の出題傾向のタブもあります。 | [一覧](https://shinu-easy.github.io/hsk-chuken-vocab/)・[説明](https://github.com/SHINU-easy/hsk-chuken-vocab)・[claude.ai版](https://claude.ai/artifact/39FmnB6zspmKkwmB8U9ieR) |
 
 ## 漢字・漢文を学ぶ
 
