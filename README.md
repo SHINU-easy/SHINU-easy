@@ -10,7 +10,7 @@
 
 | アプリ | 内容 | 開く |
 |---|---|---|
-| **中国語初級作文4段道場**<br>`chugokugo-4dan-dojo` | 初級文法44課を、肯定文・否定文・“吗”疑問文・反復疑問文の4つの形で作文して身につけます。作文・リスニング・発音・単語テスト・印刷用プリントつき。 | [アプリ](https://shinu-easy.github.io/chugokugo-4dan-dojo/)・[説明](https://github.com/SHINU-easy/chugokugo-4dan-dojo) |
+| **中国語初級作文4段道場**<br>`chugokugo-4dan-dojo` | 初級文法47課を、肯定文・否定文・“吗”疑問文・反復疑問文の4つの形で作文して身につけます。作文・リスニング・発音・単語テスト・印刷用プリントつき。 | [アプリ](https://shinu-easy.github.io/chugokugo-4dan-dojo/)・[説明](https://github.com/SHINU-easy/chugokugo-4dan-dojo) |
 | **一周トーク**（中国語・日本語 会話練習＆インタビューシート）<br>`chugokugo-nihongo-isshu-talk` | 曜日・時間帯・時刻と1週間の予定を話題に、会話練習 → 友だちへのインタビュー → 予定の比較 → 中国語での発表までを1つのアプリで進めます。 | [アプリ](https://shinu-easy.github.io/chugokugo-nihongo-isshu-talk/)・[説明](https://github.com/SHINU-easy/chugokugo-nihongo-isshu-talk) |
 
 ## 漢字・漢文を学ぶ
