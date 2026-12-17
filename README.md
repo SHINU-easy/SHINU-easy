@@ -19,7 +19,7 @@
 | アプリ・資料 | 内容 | 開く |
 |---|---|---|
 | **漢字 筆順れんしゅう**（日中の漢字ドリル・準備版）<br>`kanji-hanzi-drill` | 常用漢字2136字の筆順を、一画ずつアニメーションで示します。なぞり書き・読み・漢検の級つき。将来は中国語の簡体字・繁体字の筆順も加える予定です。 | [アプリ](https://shinu-easy.github.io/kanji-hanzi-drill/)・[説明](https://github.com/SHINU-easy/kanji-hanzi-drill) |
-| **中学漢文・漢詩 クロスリンガル・ハブ**<br>`kanbun-kanshi-hub` | 中学校で学ぶ漢文・漢詩10作品を、白文・訓読文・書き下し文・現代語訳で読み、英語訳・現代中国語と見比べます。熟語ごとの朗読や、白文の上に出る熟語の構成（並列・修飾など）のラベルもあります。国語の先生が現代中国語を紹介するときにも使えます。 | [アプリ](https://shinu-easy.github.io/kanbun-kanshi-hub/)・[説明](https://github.com/SHINU-easy/kanbun-kanshi-hub) |
+| **中学漢文・漢詩 クロスリンガル・ハブ**<br>`kanbun-kanshi-hub` | 中学校で学ぶ漢文・漢詩10作品を、白文・訓読文・書き下し文・現代語訳で読み、英語訳・現代中国語と見比べます。熟語ごとの朗読や、白文の上に出る熟語の構成（並列・修飾など）のラベル、全作品の鑑賞カード（作品のあらまし・鑑賞の問い・超訳の例）もあります。国語の先生が現代中国語を紹介するときにも使えます。 | [アプリ](https://shinu-easy.github.io/kanbun-kanshi-hub/)・[説明](https://github.com/SHINU-easy/kanbun-kanshi-hub) |
 
 ## 日本の文化と日本語を学ぶ
 
