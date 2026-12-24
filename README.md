@@ -35,7 +35,7 @@
 | 資料 | 内容 | 開く |
 |---|---|---|
 | **授業で使えるアプリ集**<br>`kyozai-link` | 国語・日本語の授業で使えるアプリ3つ（はじめての年賀状、中学漢文・漢詩、漢字の筆順）のリンク集。向いている授業・使い方・QRコードつきで、同僚の先生にURL1つで渡せます。A4・1枚に印刷もできます。 | [ページ](https://shinu-easy.github.io/kyozai-link/)・[説明](https://github.com/SHINU-easy/kyozai-link) |
-| **学習指導要領 ノート集**<br>`gakushu-shido-yoryo` | 学習指導要領（幼・小・中：平成29年告示、高：平成30年告示）の告示本文・解説と、特別支援学校（幼稚部、小学部・中学部、高等部）の告示本文、次期改訂の整理ノート。Obsidian・AIで使いやすいMarkdown形式です（出典：文部科学省ホームページ。編集・加工あり）。 | [説明・ダウンロード](https://github.com/SHINU-easy/gakushu-shido-yoryo) |
+| **学習指導要領 ノート集**<br>`gakushu-shido-yoryo` | 学習指導要領（幼・小・中：平成29年告示、高：平成30年告示）の告示本文・解説と、特別支援学校（幼稚部、小学部・中学部、高等部）の告示本文と解説 自立活動編、次期改訂の整理ノート。Obsidian・AIで使いやすいMarkdown形式です（出典：文部科学省ホームページ。編集・加工あり）。 | [説明・ダウンロード](https://github.com/SHINU-easy/gakushu-shido-yoryo) |
 
 ## 経歴と出版物
 
